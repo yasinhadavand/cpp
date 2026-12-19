@@ -16,7 +16,7 @@ void InStudentDetail(){
 }
 void OutStudentDetail(){
 	for(int i=0; i<3; i++){
-		cout<<"Student ID :"<<list[i].id<<"Student CGPA : "<<list[i].cgpa<<endl;
+		cout<<"Student ID :"<<list[i].id<<endl<<"Student CGPA"<<list[i].cgpa<<endl;
 	}
 }
 void maxCGPA(){
@@ -29,7 +29,7 @@ void maxCGPA(){
 			maxIndex = 1;
 		}
 	}
-	cout<<"Student max CGPA with ID : "<<list[maxIndex].id<<" CGPA :"<<list[maxIndex].cgpa<<endl; 
+	cout<<"Student with ID :"<<list[maxIndex].id<<"CGPA :"<<list[maxIndex].cgpa; 
 }
 void Avrage(){
 	float totalCgpa = 0;
@@ -38,7 +38,13 @@ void Avrage(){
 	}
 	float avecgpa = totalCgpa/3;
 	
-	cout<<"student's average CGPA :"<<avecgpa<<endl;
+	cout<<"student average CGPA :"<<avecgpa<<endl;
+	
+	for(int i=0;i<3;i++){
+		if(list[i].cgpa>avecgpa){
+			cout<<"student id : "<<list[i].id<<"CGPA : "<<list[i].cgpa;
+		}
+	}
 }
 
 int main(){
